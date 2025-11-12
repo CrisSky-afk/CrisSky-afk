@@ -2,7 +2,7 @@
 
 ## 🎯 Sobre mim
 
-Cadete na **42 São Paulo**, dando meus primeiros passos na área de tecnologia com foco em programação de baixo nível e desenvolvimento de software. Atualmente mergulhando fundo em **C**.
+Cadete na **42 São Paulo**, estou dando meus primeiros passos na área de tecnologia com foco em programação de baixo nível e desenvolvimento de software. Atualmente mergulhando fundo em **C**.
 
 💡 Estou em constante aprendizado, construindo uma base sólida em fundamentos de programação e buscando evoluir a cada projeto.
 
@@ -57,8 +57,6 @@ Explorando o mundo dos fractais com a biblioteca gráfica MiniLibX.
 ## 📫 Como me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cristiane-suominsky-6b95662a0)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CrisSky-afk)
-
 ---
 
 ⭐ *"A jornada de mil milhas começa com um único passo"* - Lao Tzu
